@@ -192,19 +192,40 @@ function HabitSidebarInner() {
       <SidebarFooter className="px-3 pb-3 group-data-[collapsible=icon]:hidden">
         <div className="group/sidebar relative flex flex-col gap-2 rounded-lg border p-4 text-sm w-full bg-background">
           <div className="text-balance text-base font-semibold leading-tight">
-            Open-source layouts by lndev-ui
+            Design by ln-dev7
           </div>
           <div className="text-xs text-muted-foreground">
-            Collection of beautifully crafted open-source layouts built with shadcn/ui.
+            Layout inspired by the open-source{" "}
+            <Link
+              href="https://github.com/ln-dev7/square-ui/tree/master/templates/habit-tracker"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              Square UI Habit Tracker
+            </Link>{" "}
+            template (lndev-ui).
           </div>
-          <Link
-            target="_blank"
-            rel="noreferrer"
-            className="absolute inset-0"
-            href="https://square.lndevui.com"
-          >
-            <span className="sr-only">Square by lndev-ui</span>
-          </Link>
+          <div className="flex flex-wrap gap-2 pt-1">
+            <Button size="sm" variant="outline" className="h-7 text-xs" asChild>
+              <Link
+                href="https://square-ui-habit-tracker.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live demo
+              </Link>
+            </Button>
+            <Button size="sm" variant="outline" className="h-7 text-xs" asChild>
+              <Link
+                href="https://x.com/ln_dev7"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @ln_dev7
+              </Link>
+            </Button>
+          </div>
           <Button size="sm" className="w-full" asChild>
             <Link href="https://square.lndevui.com" target="_blank" rel="noopener noreferrer">
               square.lndevui.com

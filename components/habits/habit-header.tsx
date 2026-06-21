@@ -36,9 +36,9 @@ export function HabitHeader() {
           </Button>
         </AddHabitDialog>
         <ThemeToggle />
-        <Button variant="ghost" size="icon" asChild className="size-8">
+        <Button variant="ghost" size="icon" asChild className="size-8" title="Original template by ln-dev7">
           <Link
-            href="https://github.com/ln-dev7/square-ui"
+            href="https://github.com/ln-dev7/square-ui/tree/master/templates/habit-tracker"
             target="_blank"
             rel="noopener noreferrer"
           >

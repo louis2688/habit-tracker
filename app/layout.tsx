@@ -9,7 +9,8 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: "Forma — Habit Tracker",
-  description: "A beautiful habit tracking app built with Next.js and shadcn/ui",
+  description:
+    "A beautiful habit tracking app built with Next.js and shadcn/ui. Design inspired by ln-dev7's Square UI Habit Tracker.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
